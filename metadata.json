@@ -1,0 +1,6 @@
+{
+  "name": "RPM PDV",
+  "description": "Sistema de PDV completo (RPM PDV) para gestão de inventário, clientes e relatórios financeiros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
